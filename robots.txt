@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--spsr57dfxisme.com/sitemap.xml
